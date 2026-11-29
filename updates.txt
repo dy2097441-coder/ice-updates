@@ -5,5 +5,5 @@ update 1 0.11.1 iceberg-0.11.1.upt 236100 Fixes the extra mouse pointer left beh
 update 2 0.11.2 iceberg-0.11.2.upt 238532 More reliable network: lost packets are recovered, ARP answered
 update 3 0.11.3 iceberg-0.11.3.upt 297892 Secure https: TLS 1.3 with certificate checking, no proxy needed
 update 4 0.11.4 iceberg-0.11.4.upt 300324 Faster https and downloads; browser tries https first
-update 5 0.11.4 iceberg-0.11.5.upt 300324 Update .app environment
-
+update 5 0.11.5 iceberg-0.11.5.upt 336040 Apps get timers, arrow keys and arrays; Snake game
+update 6 0.12.0 iceberg-0.12.0.upt 336104 More room: big buffers moved out of low memory
