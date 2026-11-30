@@ -9,3 +9,4 @@ update 5 0.11.5 iceberg-0.11.5.upt 336040 Apps get timers, arrow keys and arrays
 update 6 0.12.0 iceberg-0.12.0.upt 336104 More room: big buffers moved out of low memory
 update 7 0.12.1 iceberg-0.12.1.upt 341932 Browser: gzip pages, cookies, POST forms, password boxes
 update 8 0.12.2 iceberg-0.12.2.upt 350828 Browser: JPEG and GIF pictures
+update 9 0.12.3 iceberg-0.12.3.upt 370604 Browser: CSS lite (colours, hidden parts, fonts)
