@@ -11,3 +11,4 @@ update 7 0.12.1 iceberg-0.12.1.upt 341932 Browser: gzip pages, cookies, POST for
 update 8 0.12.2 iceberg-0.12.2.upt 350828 Browser: JPEG and GIF pictures
 update 9 0.12.3 iceberg-0.12.3.upt 370604 Browser: CSS lite (colours, hidden parts, fonts)
 update 10 0.12.4 iceberg-0.12.4.upt 372780 Browser: linked style sheets (.css files)
+update 11 0.12.5 iceberg-0.12.5.upt 372908 More room: bigger stack outside low memory, 480 KB updates
